@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeSprint | Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">⌨ Type<span>Sprint</span></div>
+        <div class="best">🏆 Personal Best: <span id="best">0 WPM</span></div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="tag">⚡ IMPROVE YOUR TYPING SKILLS</p>
+            <h1>Test Your <span>Typing Speed.</span></h1>
+            <p class="subtitle">
+                Challenge yourself, improve your accuracy and become a faster typist.
+            </p>
+        </section>
+
+        <section class="test-card">
+
+            <div class="duration">
+                <button class="time-btn active" data-time="30">30 Seconds</button>
+                <button class="time-btn" data-time="60">60 Seconds</button>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <p>WPM</p>
+                    <h2 id="wpm">0</h2>
+                </div>
+                <div class="stat">
+                    <p>Accuracy</p>
+                    <h2 id="accuracy">100%</h2>
+                </div>
+                <div class="stat">
+                    <p>Errors</p>
+                    <h2 id="errors">0</h2>
+                </div>
+                <div class="stat">
+                    <p>Time Left</p>
+                    <h2 id="timer">30s</h2>
+                </div>
+            </div>
+
+            <div id="quote" class="quote">
+                Click Start Test to begin your typing challenge!
+            </div>
+
+            <textarea
+                id="input"
+                placeholder="Your typing will start here..."
+                disabled
+            ></textarea>
+
+            <button id="startBtn" class="start-btn">Start Test →</button>
+
+            <div id="result" class="result hidden">
+                <h2>🎉 Test Completed!</h2>
+                <p>Your typing performance</p>
+                <div class="result-stats">
+                    <div>
+                        <h3 id="finalWpm">0</h3>
+                        <p>WPM</p>
+                    </div>
+                    <div>
+                        <h3 id="finalAccuracy">0%</h3>
+                        <p>Accuracy</p>
+                    </div>
+                    <div>
+                        <h3 id="finalErrors">0</h3>
+                        <p>Errors</p>
+                    </div>
+                </div>
+                <p id="message"></p>
+                <button id="restartBtn" class="start-btn">Try Again ↻</button>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Practice daily. Type faster. Achieve more. 🚀</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
