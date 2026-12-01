@@ -6,6 +6,11 @@ TypeSprint is a simple and interactive typing speed test website that helps user
 
 🚀 **Try TypeSprint here:** https://dhenisha24.github.io/TypeSprint/
 
+## 📸 Screenshots
+
+### Home Screen
+![TypeSprint Home Screen](assets/home.png)
+
 ## ✨ Features
 
 - 30-second and 60-second typing challenges
