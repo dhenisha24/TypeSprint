@@ -9,7 +9,7 @@ TypeSprint is a simple and interactive typing speed test website that helps user
 ## 📸 Screenshots
 
 ### Home Screen
-![TypeSprint Home Screen](assets/home.png)
+![TypeSprint Home Screen](assets/Home.png)
 
 ## ✨ Features
 
