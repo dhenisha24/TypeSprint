@@ -8,8 +8,14 @@ TypeSprint is a simple and interactive typing speed test website that helps user
 
 ## 📸 Screenshots
 
-### Home Screen
+### 1. Home Screen
 ![TypeSprint Home Screen](assets/Home.png)
+
+### 2. Typing in Progress
+![TypeSprint Typing Screen](assets/working.png)
+
+### 3. Results Screen
+![TypeSprint Results Screen](assets/result.png)
 
 ## ✨ Features
 
