@@ -1,7 +1,10 @@
-
 # ⌨️ TypeSprint – Typing Speed Test
 
 TypeSprint is a simple and interactive typing speed test website that helps users measure and improve their typing speed and accuracy through timed challenges.
+
+## 🌐 Live Demo
+
+🚀 **Try TypeSprint here:** https://dhenisha24.github.io/TypeSprint/
 
 ## ✨ Features
 
